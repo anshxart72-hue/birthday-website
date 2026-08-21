@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday to my babu ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #8e44ad);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+.photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 30px rgba(255,255,255,0.7);
+    margin: 20px;
+}
+
+.message {
+    font-size: 18px;
+    line-height: 1.7;
+    background: rgba(0,0,0,0.15);
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    background: white;
+    color: #e84393;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#surprise {
+    display: none;
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 25px;
+    animation: float 5s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+song.mp3
+<body> 
+
+<div class="container">
+
+    <h1>🎂 Happy Birthday to my jaan❤️</h1>
+
+    <!-- AROHI -->
+    <h2>My Dear <span id="name">AROHI</span> 💕</h2>
+
+    <!-- photo.jpg -->
+    <img src="photo.jpg" class="photo" alt="Birthday Photo">
+
+    <!-- 13 -->
+    <h2>🎉 You Are <span id="age">13</span> Years Old 🎉</h2>
+
+    <!-- LETTER -->
+    <div class="message">
+        <p>
+            💖 Happy Birthday to a very special person! 💖
+        </p>
+
+        <p>
+            Today is your special day and I just want to say
+            that you deserve lots of happiness, smiles and beautiful moments.
+        </p>
+
+        <p>
+            May your every dream come true and may your life
+            always be filled with love, laughter and happiness. 🌸
+        </p>
+
+        <p>
+            Once again, <b>Happy Birthday! 🎂🎈❤️</b>
+        </p>
+    </div>
+
+    <!-- UDARIYAN -->
+    <h3>🎵 Your favroite song  🎵</h3>
+
+    <audio id="song" controls loop>
+        <source src="happy.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <br>
+
+    <button onclick="playSong()">▶️ Play Song</button>
+
+    <button onclick="showSurprise()">💝 Open Surprise</button>
+
+    <div id="surprise">
+        🎁 Surprise! 🎁
+        <br><br>
+       MERI BABU Arohi ❤️
+
+मुझे नहीं पता कि ये बात कैसे कहूँ, इसलिए सोचा कि इसे लिखकर कहना शायद आसान होगा।
+
+मैं तुम्हें 6th class से पसंद करता हूँ। धीरे-धीरे मुझे एहसास हुआ कि तुम मेरे लिए बाकी लोगों से थोड़ी ज्यादा special हो। तुम्हारी smile और तुम्हारा बात करने का तरीका मुझे हमेशा अच्छा लगता है। 😊
+
+आज पहली बार हिम्मत करके तुम्हें ये बताना चाहता हूँ कि मैं तुम्हें पसंद करता हूँ। ❤️
+
+मैं तुमसे किसी जवाब के लिए pressure नहीं डालना चाहता। अगर तुम्हारी feelings ऐसी नहीं हैं, तो भी मैं तुम्हारी बात और तुम्हारे decision की respect करूँगा।
+
+बस इतना चाहता था कि जो बात इतने समय से दिल में थी, वो तुम्हें पता हो।
+
+— Ansh 💙! ❤️
+        <br>
+        Keep smiling always 😊✨
+    </div>
+
+</div>
+
+<script>
+
+// ==============================
+// CUSTOMIZE THESE
+// ==============================
+
+let personName = "AROHI";
+let personAge = "13";
+
+// ==============================
+// DON'T CHANGE BELOW
+// ==============================
+
+document.getElementById("name").innerText = personName;
+document.getElementById("age").innerText = personAge;
+
+function playSong() {
+    let song = document.getElementById("song");
+    song.play();
+}
+
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+
+    for(let i = 0; i < 30; i++) {
+        createHeart();
+    }
+}
+
+function createHeart() {
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+// Floating hearts automatically
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+</html>
